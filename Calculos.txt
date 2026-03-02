@@ -1,0 +1,9 @@
+
+export function Desconto(valor, porcentagem) {
+    return valor * (porcentagem / 100);
+}
+
+export function frete(preco) {
+    const frete = preco / 10;
+    return frete;
+}
